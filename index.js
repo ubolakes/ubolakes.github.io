@@ -12,6 +12,7 @@ const rv_encapsulator = document.getElementById('rv_encapsulator');
 const cva6_te_connector = document.getElementById('cva6_te_connector');
 const cg_project = document.getElementById('cg_project');
 const dlx_simulator = document.getElementById('dlx_simulator');
+const breakout_clone = document.getElementById('breakout_clone');
 
 bindCallbacks();
 
@@ -29,6 +30,7 @@ function bindCallbacks() {
     cva6_te_connector.addEventListener("click", showConnectorWindow);
     cg_project.addEventListener("click", showCGProjectWindow);
     dlx_simulator.addEventListener("click", showSimulatorWindow);
+    breakout_clone.addEventListener("click", showBreakoutWindow);
 }
 
 // shows initial window
@@ -220,3 +222,27 @@ function showSimulatorWindow() {
         frame.show();
     }
 }
+
+function showBreakoutWindow() {
+    var frame = jsFrame.getWindowByName('BreakoutWindow');
+
+    // checks if it exists before creating a new one
+    if (frame) {
+        frame.requestFocus();
+        // frame.show();
+    } else {
+        const frame = jsFrame.create({
+            name: 'BreakoutWindow',
+            title: 'Breakout in Godot',
+            left: 20 + getRandomInt(), top: 150 + getRandomInt(), width: 500, height: 300,
+            movable: true,// Enable to be moved  by mouse
+            resizable: false,// Enable to be resized by mouse
+            html: getContent('breakout_clone_text')
+        });
+
+        // show frame
+        frame.show();
+    }
+}
+
+

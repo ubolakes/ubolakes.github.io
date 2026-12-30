@@ -29,6 +29,7 @@
             <li class="menu-item" id="cva6_te_connector">CVA6 TE Connector</li>
             <li class="menu-item" id="cg_project">CG Project ThreeJS</li>
             <li class="menu-item" id="dlx_simulator">DLX Simulator</li>
+            <li class="menu-item" id="breakout_clone">Breakout in Godot</li>
         </ul>
     </div>
 
@@ -328,6 +329,37 @@
             </p>
         </div>
     </template>
+
+    <template id="breakout_clone_text">
+    <div class="nx-body">
+        <h1>Breakout in Godot</h1>
+        <p>A simple clone of the classic <i>Breakout</i> arcade game, made with the Godot engine with the goal of
+            learning how to use its development environment.</p>
+
+        <h2>Gameplay</h2>
+        <ul>
+            <li><b>Aim and launch:</b> point with the mouse and left-click to throw the ball</li>
+            <li><b>Paddle:</b> move it with the keyboard; the point where the ball hits it changes the bounce angle
+            </li>
+            <li><b>Goal:</b> destroy all the coloured blocks before running out of balls, scoring 100 points for
+                each block</li>
+        </ul>
+
+        <h2>What I practised</h2>
+        <ul>
+            <li>Splitting the game into scenes (player, ball, block, arena, HUD)</li>
+            <li>Communication between scenes through signals</li>
+            <li>Collision handling and block generation in GDScript</li>
+        </ul>
+
+        <p class="nx-links">
+            <a href="breakout/BreakOut_web.html" target="_blank" rel="noopener">
+                Play
+            </a>
+        </p>
+    </div>
+</template>
+
 
     <script src="index.js"></script>
 
